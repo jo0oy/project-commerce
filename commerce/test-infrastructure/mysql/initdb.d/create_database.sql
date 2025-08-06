@@ -1,0 +1,8 @@
+CREATE DATABASE IF NOT EXISTS user_db;
+CREATE DATABASE IF NOT EXISTS coupon_db;
+CREATE DATABASE IF NOT EXISTS point_db;
+
+GRANT ALL PRIVILEGES ON user_db.* TO 'mysqluser'@'%';
+GRANT ALL PRIVILEGES ON coupon_db.* TO 'mysqluser'@'%';
+GRANT ALL PRIVILEGES ON point_db.* TO 'mysqluser'@'%';
+FLUSH PRIVILEGES;
